@@ -15,12 +15,4 @@ class ApplicationTests {
 	void contextLoads() {
          
 	}
-
-	// @Autowired
-	// private EmailService service;
-
-	// @Test
-	// void sendEmail(){
-	// 	service.sendEmail("harshsahu1143@gmail.com", "Testing purpose", "this is scm project working on email service");
-	// }
 }
